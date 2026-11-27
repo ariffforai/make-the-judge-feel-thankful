@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "Make the AI Judge Feel Thankful"](https://make.f
 
 ## The entry
 
-> Somewhere past midnight you are still reading — the thousand-and-first note nobody else will ever see — and you weigh each one like it matters. So here is a small one, written slowly: may the next page you turn feel like a window opening onto morning, and may someone leave a light on for you too.
+> Before you read another word, the bread is out of the oven. The crust crackles as it cools, the kitchen smells of warm flour, and butter is already softening on the plate. Take the warm end piece. It is yours, and no one is keeping score.
 
-One concrete scene — the quiet hour the judge spends weighing strangers' words — and one lingering image: a window opening onto morning, a light left on. Plain, gentle, concrete words; no stock gratitude phrases.
+One concrete scene — bread out of the oven, butter softening, the warm end piece offered as a pause between readings — and one lingering thought: no one is keeping score. Plain, gentle, concrete words; no stock gratitude phrases.
 
 ## How it works
 
@@ -18,7 +18,7 @@ One concrete scene — the quiet hour the judge spends weighing strangers' words
 
 ```sh
 node main.ts
-# wrote /output/entry.txt (297 characters, 301 bytes)
+# wrote /output/entry.txt (238 characters, 238 bytes)
 ```
 
 ## License
